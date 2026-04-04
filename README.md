@@ -1,7 +1,9 @@
 <h1 align="center">Ata İlhan Köktürk</h1>
 <h3 align="center">Multi-diciplinary developer.</h3>
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=atailh4n&label=Profile%20views&color=0e75b6&style=for-the-badge&color=grey" alt="atailh4n" /> <a href="https://atailh4n.vercel.app">Visit my website</a> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=atailh4n&label=Profile%20views&color=0e75b6&style=for-the-badge&color=grey" alt="atailh4n" />
+</p>
 
 - Currently working on: **S.A.K.İ.N. Go Edition**
 
@@ -11,9 +13,9 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="center">
-<a href="https://linkedin.com/in/atailh4n" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="atailh4n" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/atailhan67" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="atailhan67" height="30" width="40" /></a>
-<a href="https://instagram.com/ataik67" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ataik67" height="30" width="40" /></a>
+  <a href="https://linkedin.com/in/atailh4n" target="blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="atailh4n" height="30" width="40" />
+  </a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
@@ -21,5 +23,5 @@
 
 <h3>GitHub Stats</h3>
 <div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=atailh4n&theme=radical&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=atailh4n&theme=radical&hide_border=true" />
 </div>
