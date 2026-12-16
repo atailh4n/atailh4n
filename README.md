@@ -1,5 +1,4 @@
 <h1 align="center">Ata İlhan Köktürk</h1>
-<h3 align="center">Multi-diciplinary developer.</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=atailh4n&label=Profile%20views&color=0e75b6&style=for-the-badge&color=grey" alt="atailh4n" />
@@ -8,8 +7,6 @@
 - Currently working on: **Personal project**
 
 - Currently learning: **Rust**
-
-- Knows well: **Express, MongoDB, JavaScipt, TypeScript, MySQL, php, Godot GDScript, Unity# (C#)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="center">
